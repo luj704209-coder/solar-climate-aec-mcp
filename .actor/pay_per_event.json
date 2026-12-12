@@ -1,0 +1,12 @@
+{
+  "tool-call": {
+    "eventTitle": "Standard MCP tool call",
+    "eventDescription": "Flat fee for completing a standard single-query MCP tool call (solar position, psychrometrics, or shading overhang).",
+    "eventPriceUsd": 0.05
+  },
+  "batch-analysis": {
+    "eventTitle": "Multi-day climate archive / forecast analysis",
+    "eventDescription": "Fee for fetching and computing multi-day Open-Meteo irradiance, HDD, CDD, and precipitation statistics.",
+    "eventPriceUsd": 0.15
+  }
+}
